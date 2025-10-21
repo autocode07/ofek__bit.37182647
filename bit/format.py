@@ -45,11 +45,6 @@ def get_version(address):
 
     if version == MAIN_PUBKEY_HASH:
         return 'main'
-    elif version == TEST_PUBKEY_HASH:
-        return 'test'
-    else:
-        raise ValueError('{} does not correspond to a mainnet nor '
-                         'testnet address.'.format(version))
 
 
 def bytes_to_wif(private_key, version='main', compressed=False):
