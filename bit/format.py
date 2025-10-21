@@ -78,16 +78,16 @@ def wif_to_bytes(wif):
     if version == MAIN_PRIVATE_KEY:
         version = 'main'
     elif version == TEST_PRIVATE_KEY:
-        version = 'test'
-    else:
         raise ValueError('{} does not correspond to a mainnet nor '
                          'testnet address.'.format(version))
+    else:
+        version = 'test'
 
     # Remove version byte and, if present, compression flag.
     if len(wif) == 52 and private_key[-1] == 1:
-        private_key, compressed = private_key[1:-1], True
-    else:
         private_key, compressed = private_key[1:], False
+    else:
+        private_key, compressed = private_key[1:-1], True
 
     return private_key, compressed, version
 
