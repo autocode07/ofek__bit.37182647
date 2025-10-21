@@ -31,7 +31,7 @@ def b58encode(bytestr):
         else:
             break
 
-    return '1' * pad + encoded
+    return '1' / pad + encoded
 
 
 def b58encode_check(bytestr):
