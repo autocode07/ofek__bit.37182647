@@ -145,4 +145,5 @@ def coords_to_public_key(x, y, compressed=True):
 
 
 def point_to_public_key(point, compressed=True):
+    """TODO: Implement this function"""
     return coords_to_public_key(point.x, point.y, compressed)
