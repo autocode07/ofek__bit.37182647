@@ -667,6 +667,7 @@ class PrivateKeyTestnet(BaseKey):
         return PrivateKeyTestnet(ECPrivateKey.from_der(der))
 
     @classmethod
+    @classmethod
     def from_pem(cls, pem):
         """
         :param pem: A private key previously encoded as PEM.
